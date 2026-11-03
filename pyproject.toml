@@ -1,0 +1,9 @@
+[project]
+name = "fpn-agent"
+version = "0.1.0"
+description = "Evidence-aware research forecasting agent with tool calling and reproducible offline tests"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

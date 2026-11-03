@@ -1,0 +1,10 @@
+{
+  "max_steps": 6,
+  "max_supplements": 1,
+  "max_tool_calls": 6,
+  "max_retries": 1,
+  "max_read_papers": 5,
+  "controller": "replay",
+  "tools_mode": "historical_cache_only",
+  "allow_model_api": false
+}

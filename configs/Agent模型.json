@@ -1,0 +1,8 @@
+{
+  "model": "qwen3.8-flash",
+  "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "allow_max_override": false,
+  "automatic_model_fallback": false,
+  "scope": "Independent Agent only; do not inherit or change FPN-RAG production model",
+  "documentation": "https://help.aliyun.com/en/model-studio/qwen3-8-flash"
+}

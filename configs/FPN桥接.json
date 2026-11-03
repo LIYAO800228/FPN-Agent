@@ -1,0 +1,17 @@
+{
+  "rag_root": "external/FPN-RAG",
+  "python": "python",
+  "default_library": "main",
+  "max_retrievals": 2,
+  "max_flash_calls": 12,
+  "max_embedding_calls": 40,
+  "max_bohrium_calls": 1,
+  "embedding_model": "text-embedding-v4",
+  "embedding_dimensions": 1024,
+  "libraries": {
+    "main": "data/vector_store/faiss_index",
+    "LNP": "data/vector_store/robustness_topics/faiss_lnp_pharmacology_pharmacy_1950_2019",
+    "SOFTROB": "data/vector_store/robustness_topics/faiss_softrob_robotics_1950_2019",
+    "FC": "data/vector_store/robustness_topics/faiss_fc_energy_fuels_1950_2019"
+  }
+}

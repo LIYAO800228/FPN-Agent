@@ -1,0 +1,14 @@
+[
+  {"id":"normal","name":"正常检索与预测","fault":"none","expected":"completed"},
+  {"id":"timeout_once","name":"检索首次超时","fault":"timeout_once","expected":"completed"},
+  {"id":"duplicates","name":"返回文献有重复","fault":"duplicates","expected":"completed"},
+  {"id":"short_abstract","name":"包含标题型短记录","fault":"none","expected":"completed"},
+  {"id":"empty","name":"首次检索为空","fault":"empty","expected":"stopped"},
+  {"id":"cache_miss","name":"问题与历史缓存不匹配","fault":"none","query_suffix":" 请额外关注传感应用。","expected":"stopped"},
+  {"id":"ambiguous","name":"用户没有给出主题","fault":"none","query":"预测未来热点","expected":"needs_clarification"},
+  {"id":"date_conflict","name":"证据截止时间与目标年份冲突","fault":"none","start_year":2026,"expected":"needs_clarification"},
+  {"id":"budget","name":"工具预算为零","fault":"none","max_tool_calls":0,"expected":"stopped"},
+  {"id":"unknown","name":"检索请求结果不明","fault":"unknown","expected":"stopped"},
+  {"id":"invalid_params","name":"工具参数不合法","fault":"invalid_params","expected":"stopped"},
+  {"id":"step_limit","name":"决策次数不足以完成任务","fault":"none","max_steps":2,"expected":"stopped"}
+]
