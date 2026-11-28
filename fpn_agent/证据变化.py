@@ -11,6 +11,7 @@ def extract_selected_ids(selected):
             paper_id = paper["id"]
             if not isinstance(paper_id, str) or not paper_id.strip():
                 raise ValueError("Paper id must be a non-empty string.")
+            paper_id = paper_id.strip()
             raw_count += 1
             if paper_id not in seen:
                 seen.add(paper_id)
