@@ -40,6 +40,12 @@ class SelectedIdExtractionTests(unittest.TestCase):
         self.assertEqual(extract_selected_ids({}), {
             "paper_ids": [], "raw_count": 0, "duplicate_occurrences": 0})
 
+    def test_padded_id_does_not_count_as_new_evidence(self):
+        selected = {"foundational": [{"id": " A "}], "cutting_edge": [{"id": "A"}]}
+        self.assertEqual(extract_selected_ids(selected), {
+            "paper_ids": ["A"], "raw_count": 2, "duplicate_occurrences": 1})
+        self.assertEqual(selected["foundational"][0]["id"], " A ")
+
     def test_missing_or_invalid_id_is_not_silently_skipped(self):
         with self.assertRaises(KeyError):
             extract_selected_ids({"foundational": [{}]})
